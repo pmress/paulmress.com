@@ -395,6 +395,10 @@ img { max-width: 100%; display: block; }
   align-items: center;
 }
 
+/* Lets the hero copy column shrink below its max-content width on narrow
+   screens, so a long h1 (width: max-content) wraps instead of overflowing. */
+.hero-copy { min-width: 0; }
+
 .hero h1 {
   font-size: var(--text-hero);
   margin-bottom: var(--space-5);
@@ -629,6 +633,86 @@ section { padding: var(--space-11) 0; }
   max-width: 620px;
   font-size: var(--text-lg);
   margin-bottom: var(--space-9);
+}
+
+/* ---------- Built panel (homepage: how this site was built) ---------- */
+.built { padding: 0 0 var(--space-11); }
+
+.built-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: var(--space-9);
+  padding: clamp(28px, 5vw, 56px);
+  background: var(--color-dark);
+  color: var(--color-dark-ink);
+  border-radius: var(--radius);
+}
+
+.built-copy .section-title { margin-bottom: var(--space-5); }
+
+.built-copy p:not(.kicker) {
+  color: rgba(243, 241, 234, 0.78);
+  margin: 0 0 var(--space-5);
+}
+
+.built-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-6);
+  margin-top: var(--space-6);
+}
+
+.built-link {
+  color: var(--color-dark-ink);
+  font-size: var(--text-base);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.built-proofs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: #33314A;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  align-self: start;
+}
+
+.built-proofs li {
+  background: var(--color-dark-alt);
+  padding: var(--space-5);
+}
+
+.built-proofs strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: var(--space-2);
+}
+
+.built-proofs span {
+  display: block;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  color: rgba(243, 241, 234, 0.72);
+}
+
+.built-proofs a { color: #B9AEFF; }
+
+@media (max-width: 860px) {
+  .built-panel { grid-template-columns: 1fr; gap: var(--space-7); }
+}
+
+@media (max-width: 480px) {
+  .built-proofs { grid-template-columns: 1fr; }
 }
 
 /* ---------- Stats (rule of three) ---------- */
