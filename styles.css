@@ -197,6 +197,7 @@ h2.kicker, h3.kicker { line-height: inherit; }
 }
 
 /* keeps in-page #hash targets from landing under the sticky header */
+.connect,
 .ds-section {
   scroll-margin-top: var(--space-11);
 }
