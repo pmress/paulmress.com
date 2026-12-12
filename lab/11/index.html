@@ -41,11 +41,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"></noscript>
 
-<link rel="stylesheet" href="../../styles.css?v=20260919">
+<link rel="stylesheet" href="../../styles.css?v=20261212b">
 
-<style>
-  main > section { padding: var(--space-9) 0; }
-</style>
 
 <script type="application/ld+json">
 {
@@ -100,7 +97,7 @@
   </nav>
 </div>
 
-<main id="main">
+<main id="main" class="lab-main">
 
   <!-- QUESTION -->
   <section class="about-intro intro-network">
@@ -143,7 +140,7 @@
   <!-- METHOD (workflow-compare centerpiece) -->
   <section>
     <div class="wrap">
-      <p class="kicker" data-reveal>Method</p>
+      <h2 class="kicker" data-reveal>Method</h2>
 
       <div class="workflow-compare" data-reveal>
         <div class="workflow-compare-row">
@@ -205,7 +202,7 @@
   <!-- THE EXPERIMENT -->
   <section>
     <div class="wrap">
-      <p class="kicker" data-reveal>The experiment</p>
+      <h2 class="kicker" data-reveal>The experiment</h2>
       <p class="section-lede" style="margin-bottom:var(--space-6);" data-reveal>Two commits, same session: one to build the whole thing, one to fix the one thing that needed fixing.</p>
 
       <div class="compare-grid" data-reveal>
@@ -252,20 +249,20 @@
   <!-- FINDING -> IMPLICATION -->
   <section>
     <div class="wrap">
-      <div class="hmw" style="text-align:center; max-width:720px; margin:0 auto; padding:var(--space-9) var(--space-8);" data-reveal>
-        <p class="kicker" style="margin-bottom:var(--space-4);">Finding</p>
-        <p class="statement" style="font-size:var(--text-heading-lg); margin-bottom:var(--space-4);">AI quickly and easily built the accessibility widget &mdash; hypothesis proven.</p>
+      <div class="hmw lab-finding" data-reveal>
+        <h2 class="kicker">Finding</h2>
+        <p class="statement statement--finding">AI quickly and easily built the accessibility widget &mdash; hypothesis proven.</p>
         <p class="statement-support">The whole feature &mdash; UI, state persistence, and site-wide integration &mdash; shipped in a single commit, with no per-page edits required.</p>
         <p class="statement-support" style="margin-top:var(--space-3);">The one thing that needed fixing &mdash; the tab&rsquo;s design &mdash; was corrected in a second commit the same session, not a rebuild.</p>
       </div>
 
-      <div style="max-width:620px; margin-top:var(--space-8);" data-reveal>
-        <p class="kicker">Implication</p>
-        <p style="margin:0; font-size:var(--text-lg); color:var(--color-ink-soft);">Building an accessibility widget isn&rsquo;t usually the hard part &mdash; deciding to prioritize it is. This experiment suggests that once someone asks for it, AI can close most of the distance between deciding and shipping in a single sitting, including catching and fixing its own design missteps along the way.</p>
+      <div class="lab-implication" data-reveal>
+        <h2 class="kicker">Implication</h2>
+        <p class="lab-implication-text">Building an accessibility widget isn&rsquo;t usually the hard part &mdash; deciding to prioritize it is. This experiment suggests that once someone asks for it, AI can close most of the distance between deciding and shipping in a single sitting, including catching and fixing its own design missteps along the way.</p>
       </div>
 
-      <div class="card card--current" style="max-width:720px; margin-top:var(--space-6);" data-reveal>
-        <p style="margin:0; font-size:var(--text-lg); font-weight:600; color:var(--color-ink);">AI quickly and easily made an accessibility feature for the website. Hypothesis proven.</p>
+      <div class="card card--current lab-takeaway" data-reveal>
+        <p class="lab-takeaway-text">AI quickly and easily made an accessibility feature for the website. Hypothesis proven.</p>
       </div>
     </div>
   </section>
@@ -273,7 +270,7 @@
   <!-- NEXT QUESTION -->
   <section>
     <div class="wrap">
-      <div class="about-cta" style="padding-top:var(--space-8); border-top:1px solid var(--color-line);" data-reveal>
+      <div class="about-cta next-question" data-reveal>
         <p class="kicker">Next Question</p>
         <h2 class="section-title">What&rsquo;s next is still open.</h2>
         <p class="section-lede">A few ideas already on the table: testing the widget with real assistive-tech users, or running it through a full WCAG audit of its own.</p>
@@ -325,6 +322,6 @@
   </div>
 </footer>
 
-<script src="../../script.js?v=20260911"></script>
+<script src="../../script.js?v=20261212b"></script>
 </body>
 </html>

@@ -1,14 +1,14 @@
 {
   "_comment": "Maps each live page to its Google Drive content brief. 'drive_modified' is the Drive doc's modifiedTime as of the last time a session actually read that doc and confirmed/updated the live page. 'last_synced' is when that happened. Run scripts/check-content-sync.py with a fresh Drive snapshot to see which pages have Drive edits newer than what's reflected here. Root Drive folder: https://drive.google.com/drive/folders/1nMEaV95H4n6V8fpqf08MqFHsKJQvg5OT",
-  "generated": "2026-08-28",
+  "generated": "2026-12-12",
   "pages": [
     {
       "path": "/",
       "file": "index.html",
       "drive_doc_id": "1vHpKC7ouOajlfCQs3HxAqxwxbcODbcj20IATX5O8u8o",
       "drive_doc_title": "Home — Content",
-      "drive_modified": "2026-09-05T16:33:10.629Z",
-      "last_synced": "2026-09-05",
+      "drive_modified": "2026-12-12T16:57:49.274Z",
+      "last_synced": "2026-12-12",
       "note": "2026-09-05: full resync at Dr. Paul's request to bring all Drive docs into agreement with what's actually live. Fixed two stale items: the Note's Experiment 1 link (was /lab/experiment1/, now /lab/1/) and the Photo section (now documents the WebP+PNG <picture> fallback shipped in the PageSpeed fixes, not a bare PNG). Everything else checked and unchanged."
     },
     {
@@ -16,8 +16,8 @@
       "file": "about/index.html",
       "drive_doc_id": "1eAtaxVMQFzkfQFMEawqNZli4MwRg9v94YXI8yPVyVcc",
       "drive_doc_title": "About — Content",
-      "drive_modified": "2026-09-05T16:35:29.051Z",
-      "last_synced": "2026-09-05",
+      "drive_modified": "2026-12-12T17:00:09.509Z",
+      "last_synced": "2026-12-12",
       "note": "2026-09-05: full section-by-section reconciliation against the live page (previously only a targeted 2026-08-31 fix) -- every section verified word-for-word against the live /about/ page's rendered text; no content drift found. Header updated to Synced. Photo note updated to mention the WebP+PNG fallback."
     },
     {
@@ -25,8 +25,8 @@
       "file": "story/index.html",
       "drive_doc_id": "1QgJs6xMtl9lwmxOHr7qvi7KksdZLIY72_eI0IPOvcDo",
       "drive_doc_title": "Story — Content",
-      "drive_modified": "2026-08-24T18:14:46.786Z",
-      "last_synced": "2026-08-24",
+      "drive_modified": "2026-12-12T17:02:02.116Z",
+      "last_synced": "2026-12-12",
       "note": "2026-09-05: checked against the live /story/ page as part of a full Drive-doc resync pass -- no drift found, left unchanged."
     },
     {
@@ -34,8 +34,8 @@
       "file": "thinking/index.html",
       "drive_doc_id": "1cpG5xkQnxLAfVPAgbVZWfhNh-Wn1Qjxb2j64MbCpUto",
       "drive_doc_title": "Thinking — Content",
-      "drive_modified": "2026-09-10T22:34:02.421Z",
-      "last_synced": "2026-09-10",
+      "drive_modified": "2026-12-12T16:59:41.206Z",
+      "last_synced": "2026-12-12",
       "note": "2026-09-03: added the 'Does AI Know Best?' node (kicker: Motherly AI) to both the live page and this brief, per Dr. Paul's direct request — provenance mark set to Human Creation. Also fixed a stale claim in this doc's first Thought section ('This is currently the only live node.' → 'This was the first live node.'), since the AI Sharpens AI node had already been live since Aug 29 without that line ever being updated. Note: this doc uses real Google Docs Heading 1/2 styles for its Thought sections (not literal '#'/'##' text like the Lab brief) — an early attempt to add the new section via Ctrl+Alt+1/2 keyboard shortcuts misfired (typed literal digits instead of applying heading styles, and the new text was accidentally appended directly onto the prior line with no paragraph break); caught immediately, undone via repeated Ctrl+Z back to the clean original state (verified via a fresh Drive API read), then redone safely: Return first to create the new paragraph, plain text typed, then each heading line's style applied afterward via the toolbar's paragraph-style dropdown. 2026-09-03 (later): added the same new Content Toolbar organism (Topic filter/sort/search) above the thought nodes, live on the page. UI-only addition, not new written content — the three thought nodes themselves are unchanged from what's already documented in the Drive brief. 2026-09-03 (later): live page gained the same progressive scroll-reveal mechanism (.scroll-sentinel / .is-scroll-hidden) above the thought nodes, from Experiment 5. UI-only addition, not new written content -- the three thought nodes themselves are unchanged from what's already documented in this brief. 2026-09-05: checked against the live /thinking/ page as part of a full Drive-doc resync pass -- no drift found beyond what was already documented, left unchanged. 2026-09-10: added the 4th node, 'Keep On Waiting' (tag: Credit Limits), to both the Drive brief (via Claude in Chrome browser automation -- same write path proven working on 2026-09-03, not the read-only Drive API connector) and the live page, per Dr. Paul's direct request. Provenance confirmed directly with Dr. Paul as Human Creation, not assumed. Live page also got a new 'Credit Limits' filter chip and the toolbar's static '3 of 3 notes' count bumped to '4 of 4' to match (script.js recomputes this at runtime regardless, but the static initial markup is kept in sync per existing convention). This doc still has no Content Brief Schema header block (Live URL / Sync status / Last synced / Components used) -- predates the schema, flagged as a retrofit candidate per the schema's own 'apply opportunistically' rule, not fixed this session. Crossing to 4 nodes trips the Schemas & Sitemap Plan's documented migration threshold: this page's JSON-LD is still CollectionPage and should migrate to a Blog/BlogPosting array (each entry with its own author/creator/digitalSourceType) -- flagged again, not performed this session, out of scope for a content sync."
     },
     {
@@ -43,8 +43,8 @@
       "file": "lab/index.html",
       "drive_doc_id": "1eY5Pr6bqaMLa_KeElfZtyAL0-l6cfYDgpa6NCuHENpg",
       "drive_doc_title": "Lab — Content",
-      "drive_modified": "2026-09-05T16:26:21.781Z",
-      "last_synced": "2026-09-05",
+      "drive_modified": "2026-12-12T17:04:54.540Z",
+      "last_synced": "2026-12-12",
       "note": "2026-09-05: added the missing Entry 004, 005, 006, and 007 rows to the Entry List in one consolidated pass (per Dr. Paul's request to bring all Drive docs into agreement with what's live), with each entry's domain tag taken directly from its live row. Status pills for Entries 1-3 checked against the live page and confirmed unchanged."
     },
     {
@@ -142,8 +142,8 @@
       "file": "lab/8/index.html",
       "drive_doc_id": "1ClAO9dT8wMGYnSdtfOYXb1BmcUHaiuTThQrBexTkBso",
       "drive_doc_title": "Experiment 8 — Can AI Create a Pre-Deploy Checker That Replaces Manual Accessibility Review — Content",
-      "drive_modified": "2026-09-09T14:40:12.941Z",
-      "last_synced": "2026-09-09",
+      "drive_modified": "2026-12-12T16:59:23.046Z",
+      "last_synced": "2026-12-12",
       "note": "Page built and brief authored together 2026-09-09, following the paulmress-lab-experiment skill. Hypothesis, Finding, Status pill (Supported), and Next Question status (\"TBD experiment\") are all Dr. Paul's own exact chat wording -- not drafted by Claude. Unlike Experiments 4-7, no page-specific authorship exception was requested or granted for an Implication paragraph this time, so that section (and the closing .card--current highlighted statement) was deliberately left out of both the brief and the live page rather than assumed -- a real structural difference from the other Shape A pages, not an oversight. The underlying work -- two accessibility-checker Python scripts (static HTML parser + Playwright-rendered), a fresh audit against the live site, and four real, verified bug fixes (unlabeled sort-selects, a heading-hierarchy skip, low-contrast decorative elements/pill, undersized touch targets) -- was built, deployed, and verified across the two prior sessions; see project-notes.md's Experiment 8 sections for full detail including commit hashes. lab/index.html got a new Entry 8 row (data-status=supported) and lab/7/index.html's Next Question CTA was repointed from the shelved avatar/chatbot idea to /lab/8/."
     },
     {
@@ -160,8 +160,8 @@
       "file": "lab/9/index.html",
       "drive_doc_id": "1cPKzK2H_YcoD1dg0IRLVnwPappcH5ga6hyUjUqtxqRY",
       "drive_doc_title": "Experiment 9 — Can AI Make WCAG Contrast Rules Understandable to Non-Experts — Content",
-      "drive_modified": "2026-09-09T18:10:20.906Z",
-      "last_synced": "2026-09-09",
+      "drive_modified": "2026-12-12T16:59:22.328Z",
+      "last_synced": "2026-12-12",
       "note": "Page built and brief authored together 2026-09-09, following the paulmress-lab-experiment skill. Hypothesis, Finding, and Status pill (Supported) are all Dr. Paul's own exact chat wording (hypothesis chosen from three Claude-drafted options; finding typed directly). Unlike Experiment 8, an Implication paragraph was freshly requested and granted for this page (same standing exception used for Experiments 4-7) -- Claude-drafted, flagged as such in the brief. This experiment is a Lab write-up about the already-shipped standalone /contrast-checker/ tool (built and deployed the same week, before this write-up) -- the same companion-page relationship as Experiment 6 (/lab/6/) + /cookie/. The underlying build reuses Experiment 8's exact WCAG contrast math (ported from Python to JavaScript) so the internal checker and the public tool can never disagree; see /contrast-checker/'s own content-manifest.json entry for that page's build detail. lab/index.html got a new Entry 9 row (data-status=supported) and lab/8/index.html's Next Question CTA was repointed from a generic placeholder to /lab/9/. Known follow-up, not yet done: the 'Lab — Content' doc's Entry List is missing rows for both Entry 008 and this Entry 009 (Entry 008 was already missing before this session -- pre-existing drift, not introduced here) -- adding entries requires Drive body edits via browser automation, not the read-only Drive connector, so it was left as a flagged follow-up rather than attempted this session."
     },
     {
@@ -169,9 +169,18 @@
       "file": "lab/11/index.html",
       "drive_doc_id": "12ybTRvUpY8ff-WWJWQtgcpnSMqPWeRBr-dqhIRBdENM",
       "drive_doc_title": "Experiment 11 — Can AI Easily Build an Accessibility Widget — Content",
-      "drive_modified": "2026-09-19T18:47:49.758Z",
-      "last_synced": "2026-09-19",
+      "drive_modified": "2026-12-12T16:59:21.144Z",
+      "last_synced": "2026-12-12",
       "note": "Page built and brief authored together 2026-09-19, following the paulmress-lab-experiment skill. Hypothesis (\"AI can easily build an accessibility widget\") and the closing Takeaway/finding line (\"AI quickly and easily made an accessibility feature for the website. Hypothesis proven.\") are Dr. Paul's own exact chat wording, not drafted by Claude; Status (Supported) and the digitalSourceType tier (AI-Collaborative) were Dr. Paul's own picks via AskUserQuestion. Write-up covers the opt-in accessibility widget (text size, contrast, motion, underline links) shipped on main just before this session in commits 7de9edf and a0fe290. The Implication paragraph is Claude-drafted (same page-specific latitude used for Experiments 4-7, 10). lab/index.html got a new Entry 11 row and toolbar count bumped to \"11 of 11\"; Experiment 10's Next Question CTA repointed from a bare /lab/ link to /lab/11/, matching the Experiment 9 -> 10 precedent. sitemap.xml and scripts/audit-site.py's PAGES list both updated."
+    },
+    {
+      "path": "/lab/10/",
+      "file": "lab/10/index.html",
+      "drive_doc_id": "1PXJ9f-N527_wY6r4mOhvnEgZxd2IlseCpoZCv1-UIDk",
+      "drive_doc_title": "Experiment 10 — Can AI Catch Its Own Mistakes Automatically — Content",
+      "drive_modified": "2026-12-12T16:59:21.770Z",
+      "last_synced": "2026-12-12",
+      "note": "2026-12-12: brief existed since 2026-09-11 but was never added here; added during the Drive audit. Next Question CTA in the brief updated to the live /lab/11/ link."
     }
   ],
   "unmanaged_pages": [
@@ -199,11 +208,6 @@
       "path": "/contrast-checker/",
       "file": "contrast-checker/index.html",
       "reason": "New standalone public tool page, shipped 2026-09-09 as item #2 of Dr. Paul's three-part accessibility-experiment sequencing (#1 was the internal pre-deploy checker, Lab Experiment 8; #3, possibly later, is a color-blindness demo). A live, in-browser WCAG contrast-ratio checker (two color fields synced swatch+hex, a swap button, a live preview, and four AA/AAA pass/fail rows) running the identical relative-luminance math as scripts/accessibility_check.py's contrast_ratio(), in script.js's initContrastChecker(). Deliberately NOT a Lab experiment write-up (no Hypothesis/Finding/Status pill) — confirmed with Dr. Paul via AskUserQuestion before building. Carries the required 'For demo purposes only' disclaimer. No Drive content brief exists yet — intentionally not Drive-managed for now, same as /cookie/ before its brief was backfilled; can be added later if Dr. Paul wants one."
-    },
-    {
-      "path": "/lab/10/",
-      "file": "lab/10/index.html",
-      "reason": "Gap found 2026-09-16: this page is live (shipped 2026-09-11, per project-notes.md) but was never added to this manifest by whatever session built it — no drive_doc_id on record here even though a Drive brief may exist. Flagged for backfill, not fixed this session."
     }
   ],
   "reference_docs": [

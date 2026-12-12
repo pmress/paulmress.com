@@ -41,11 +41,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"></noscript>
 
-<link rel="stylesheet" href="../../styles.css?v=20260919">
+<link rel="stylesheet" href="../../styles.css?v=20261212b">
 
-<style>
-  main > section { padding: var(--space-9) 0; }
-</style>
 
 <script type="application/ld+json">
 {
@@ -100,7 +97,7 @@
   </nav>
 </div>
 
-<main id="main">
+<main id="main" class="lab-main">
 
   <!-- QUESTION -->
   <section class="about-intro intro-network">
@@ -144,7 +141,7 @@
   <!-- METHOD (workflow-compare centerpiece) -->
   <section>
     <div class="wrap">
-      <p class="kicker" data-reveal>Method</p>
+      <h2 class="kicker" data-reveal>Method</h2>
 
       <div class="workflow-compare" data-reveal>
         <div class="workflow-compare-row">
@@ -205,7 +202,7 @@
   <!-- THE EXPERIMENT -->
   <section>
     <div class="wrap">
-      <p class="kicker" data-reveal>The experiment</p>
+      <h2 class="kicker" data-reveal>The experiment</h2>
       <p class="section-lede" style="margin-bottom:var(--space-6);" data-reveal>One live tool, four WCAG thresholds checked at once, and the same math Experiment 8 already proved against the real site.</p>
 
       <div class="compare-grid" data-reveal>
@@ -251,20 +248,20 @@
   <!-- FINDING -> IMPLICATION -->
   <section>
     <div class="wrap">
-      <div class="hmw" style="text-align:center; max-width:720px; margin:0 auto; padding:var(--space-9) var(--space-8);" data-reveal>
-        <p class="kicker" style="margin-bottom:var(--space-4);">Finding</p>
-        <p class="statement" style="font-size:var(--text-heading-lg); margin-bottom:var(--space-4);">The contrast checker works! It&rsquo;s interesting to use it and discover what works and what doesn&rsquo;t work.</p>
+      <div class="hmw lab-finding" data-reveal>
+        <h2 class="kicker">Finding</h2>
+        <p class="statement statement--finding">The contrast checker works! It&rsquo;s interesting to use it and discover what works and what doesn&rsquo;t work.</p>
         <p class="statement-support">Built on the exact same relative-luminance and contrast-ratio math Experiment 8 already proved against the live site &mdash; the tool and the internal checker can never quietly disagree.</p>
         <p class="statement-support" style="margin-top:var(--space-3);">Checks all four WCAG thresholds &mdash; AA and AAA, at both Normal and Large text &mdash; the moment two colors are entered.</p>
       </div>
 
-      <div style="max-width:620px; margin-top:var(--space-8);" data-reveal>
-        <p class="kicker">Implication</p>
-        <p style="margin:0; font-size:var(--text-lg); color:var(--color-ink-soft);">Experiment 8 proved AI could enforce WCAG contrast automatically, quietly, before anything ships. This experiment asked what happens when that same math stops being a gate and becomes something a person can actually touch. The difference turned out to matter: reading a pass/fail report is not the same experience as picking two colors yourself and watching the number move. Dr. Paul&rsquo;s own reaction &mdash; that it&rsquo;s interesting to use and discover what works and what doesn&rsquo;t &mdash; is itself the finding. An enforcement tool tells you that you were wrong. An exploration tool lets you find out why, on your own terms, at your own pace. Both are legitimate uses of the same formula; they just serve different moments. The rule didn&rsquo;t change between Experiment 8 and this one. What changed was who it was built for.</p>
+      <div class="lab-implication" data-reveal>
+        <h2 class="kicker">Implication</h2>
+        <p class="lab-implication-text">Experiment 8 proved AI could enforce WCAG contrast automatically, quietly, before anything ships. This experiment asked what happens when that same math stops being a gate and becomes something a person can actually touch. The difference turned out to matter: reading a pass/fail report is not the same experience as picking two colors yourself and watching the number move. Dr. Paul&rsquo;s own reaction &mdash; that it&rsquo;s interesting to use and discover what works and what doesn&rsquo;t &mdash; is itself the finding. An enforcement tool tells you that you were wrong. An exploration tool lets you find out why, on your own terms, at your own pace. Both are legitimate uses of the same formula; they just serve different moments. The rule didn&rsquo;t change between Experiment 8 and this one. What changed was who it was built for.</p>
       </div>
 
-      <div class="card card--current" style="max-width:720px; margin-top:var(--space-6);" data-reveal>
-        <p style="margin:0; font-size:var(--text-lg); font-weight:600; color:var(--color-ink);">The same formula that silently gates a deploy can also become something people want to sit and play with.</p>
+      <div class="card card--current lab-takeaway" data-reveal>
+        <p class="lab-takeaway-text">The same formula that silently gates a deploy can also become something people want to sit and play with.</p>
       </div>
     </div>
   </section>
@@ -272,7 +269,7 @@
   <!-- NEXT QUESTION -->
   <section>
     <div class="wrap">
-      <div class="about-cta" style="padding-top:var(--space-8); border-top:1px solid var(--color-line);" data-reveal>
+      <div class="about-cta next-question" data-reveal>
         <p class="kicker">Next Question &middot; 10</p>
         <h2 class="section-title">Can AI catch its own mistakes automatically, instead of waiting to be told?</h2>
         <p class="section-lede">Experiment 3 found that AI could fix a mistake once someone pointed it out. Experiment 10 tests a retake on that question: a check that runs on its own, every time the site changes, without anyone having to ask.</p>
@@ -324,6 +321,6 @@
   </div>
 </footer>
 
-<script src="../../script.js?v=20260911"></script>
+<script src="../../script.js?v=20261212b"></script>
 </body>
 </html>

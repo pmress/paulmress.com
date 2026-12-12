@@ -41,11 +41,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"></noscript>
 
-<link rel="stylesheet" href="../../styles.css?v=20260919">
+<link rel="stylesheet" href="../../styles.css?v=20261212b">
 
-<style>
-  main > section { padding: var(--space-9) 0; }
-</style>
 
 <script type="application/ld+json">
 {
@@ -100,7 +97,7 @@
   </nav>
 </div>
 
-<main id="main">
+<main id="main" class="lab-main">
 
   <!-- QUESTION -->
   <section class="about-intro intro-network">
@@ -143,7 +140,7 @@
   <!-- METHOD (workflow-compare centerpiece) -->
   <section>
     <div class="wrap">
-      <p class="kicker" data-reveal>Method</p>
+      <h2 class="kicker" data-reveal>Method</h2>
 
       <div class="workflow-compare" data-reveal>
         <div class="workflow-compare-row">
@@ -198,7 +195,7 @@
   <!-- THE EXPERIMENT -->
   <section>
     <div class="wrap">
-      <p class="kicker" data-reveal>The experiment</p>
+      <h2 class="kicker" data-reveal>The experiment</h2>
       <p class="section-lede" style="margin-bottom:var(--space-6);" data-reveal>The artifact isn&rsquo;t a writeup &mdash; it&rsquo;s the automatic checklist itself (<code style="font-family:var(--font-mono);">scripts/audit-site.py</code>), watching over the same AI-built site from <a href="/lab/1/">Experiment 1</a>, plus the two real mistakes it&rsquo;s already helped catch, described in <a href="/design-system/#principles">the design system&rsquo;s own rules</a>.</p>
 
       <div class="compare-grid" data-reveal>
@@ -235,20 +232,20 @@
        comment above) -->
   <section>
     <div class="wrap">
-      <div class="hmw" style="text-align:center; max-width:720px; margin:0 auto; padding:var(--space-9) var(--space-8);" data-reveal>
-        <p class="kicker" style="margin-bottom:var(--space-4);">Finding</p>
-        <p class="statement" style="font-size:var(--text-heading-lg); margin-bottom:var(--space-4);">Replacing the CMS didn&rsquo;t remove the job.<br>It just left it unassigned.</p>
+      <div class="hmw lab-finding" data-reveal>
+        <h2 class="kicker">Finding</h2>
+        <p class="statement statement--finding">Replacing the CMS didn&rsquo;t remove the job.<br>It just left it unassigned.</p>
         <p class="statement-support">Small style details fix themselves automatically &mdash; colors, spacing, and fonts update everywhere at once, because every page pulls them from the same shared style file.</p>
         <p class="statement-support" style="margin-top:var(--space-3);">Bigger mistakes aren&rsquo;t automatic &mdash; a leftover sentence sat in one page&rsquo;s footer until a person noticed it. That&rsquo;s exactly why an automatic checklist now runs before every page goes live, instead of relying on memory.</p>
       </div>
 
-      <div style="max-width:560px; margin-top:var(--space-8);" data-reveal>
-        <p class="kicker">Implication</p>
-        <p style="margin:0; font-size:var(--text-lg); color:var(--color-ink-soft);">Swapping AI in for a CMS doesn&rsquo;t just remove a tool &mdash; it removes whatever that tool was quietly enforcing. Something has to pick that job back up, on purpose.</p>
+      <div class="lab-implication" data-reveal>
+        <h2 class="kicker">Implication</h2>
+        <p class="lab-implication-text">Swapping AI in for a CMS doesn&rsquo;t just remove a tool &mdash; it removes whatever that tool was quietly enforcing. Something has to pick that job back up, on purpose.</p>
       </div>
 
-      <div class="card card--current" style="max-width:720px; margin-top:var(--space-6);" data-reveal>
-        <p style="margin:0; font-size:var(--text-lg); font-weight:600; color:var(--color-ink);">If you replace the CMS, replace what it was enforcing too. A design rulebook only works if something keeps checking it against what actually went live.</p>
+      <div class="card card--current lab-takeaway" data-reveal>
+        <p class="lab-takeaway-text">If you replace the CMS, replace what it was enforcing too. A design rulebook only works if something keeps checking it against what actually went live.</p>
       </div>
     </div>
   </section>
@@ -256,7 +253,7 @@
   <!-- NEXT QUESTION -->
   <section>
     <div class="wrap">
-      <div class="about-cta" style="padding-top:var(--space-8); border-top:1px solid var(--color-line);" data-reveal>
+      <div class="about-cta next-question" data-reveal>
         <p class="kicker">Next Question &middot; 3</p>
         <h2 class="section-title">Can AI catch and fix its own documentation drift?</h2>
         <p class="section-lede">This experiment found that an automatic checklist catches structural drift on its own. What it can't catch is content drift &mdash; stale wording, dead cross-references &mdash; which still needs someone to notice it on purpose. Experiment 3 tests whether AI could be the one to notice, and then actually fix it.</p>
@@ -308,6 +305,6 @@
   </div>
 </footer>
 
-<script src="../../script.js?v=20260911"></script>
+<script src="../../script.js?v=20261212b"></script>
 </body>
 </html>

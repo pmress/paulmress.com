@@ -13,6 +13,12 @@
   --color-dark: #14131B;
   --color-dark-alt: #1B1A26;
   --color-dark-ink: #F3F1EA;
+  --color-dark-ink-soft: rgba(243, 241, 234, 0.75); /* secondary text on dark surfaces */
+  --color-dark-line: #33314A;      /* hairlines/dividers on dark surfaces */
+  --color-accent-hover: #3D2FC2;   /* pressed/hover state of --color-accent */
+  --color-accent-on-dark: #B9AEFF; /* accent tint legible on --color-dark */
+  --color-success-on-dark: #7FE0A6; /* form success message on dark */
+  --color-error-on-dark: #F19A9A;   /* form error message on dark */
 
   /* Type */
   --font-display: "Fraunces", Georgia, serif;
@@ -58,6 +64,9 @@
   --duration-slow: 700ms;
 
   --max-width: 1080px;
+  --measure-sm: 560px;   /* short supporting copy */
+  --measure: 720px;      /* standard reading column / boxed callouts */
+  --measure-lg: 780px;   /* wide prose */
 }
 
 * { box-sizing: border-box; }
@@ -119,8 +128,12 @@ img { max-width: 100%; display: block; }
   margin-bottom: var(--space-4);
 }
 
+/* Section labels promoted to headings (h2.kicker on Lab pages) keep the
+   kicker's look; only the heading's display-type line-height is undone. */
+h2.kicker, h3.kicker { line-height: inherit; }
+
 .kicker-dark {
-  color: #B9AEFF;
+  color: var(--color-accent-on-dark);
 }
 
 /* ---------- Scroll progress ---------- */
@@ -185,7 +198,7 @@ img { max-width: 100%; display: block; }
 
 /* keeps in-page #hash targets from landing under the sticky header */
 .ds-section {
-  scroll-margin-top: 88px;
+  scroll-margin-top: var(--space-11);
 }
 
 .logo {
@@ -477,12 +490,6 @@ img { max-width: 100%; display: block; }
   margin-bottom: var(--space-5);
 }
 
-.hero-note {
-  font-size: var(--text-sm);
-  color: var(--color-ink-soft);
-  font-style: italic;
-}
-
 /* ---------- Hero photo ---------- */
 .hero-media {
   display: flex;
@@ -593,7 +600,7 @@ img { max-width: 100%; display: block; }
 }
 
 .btn-primary:hover {
-  background: #3d2fc2;
+  background: var(--color-accent-hover);
   box-shadow: 0 12px 26px -8px rgba(76, 58, 227, 0.7);
 }
 
@@ -642,7 +649,7 @@ section { padding: var(--space-11) 0; }
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: var(--space-9);
-  padding: clamp(28px, 5vw, 56px);
+  padding: clamp(var(--space-7), 5vw, var(--space-10));
   background: var(--color-dark);
   color: var(--color-dark-ink);
   border-radius: var(--radius);
@@ -651,7 +658,7 @@ section { padding: var(--space-11) 0; }
 .built-copy .section-title { margin-bottom: var(--space-5); }
 
 .built-copy p:not(.kicker) {
-  color: rgba(243, 241, 234, 0.78);
+  color: var(--color-dark-ink-soft);
   margin: 0 0 var(--space-5);
 }
 
@@ -678,7 +685,7 @@ section { padding: var(--space-11) 0; }
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1px;
-  background: #33314A;
+  background: var(--color-dark-line);
   border-radius: var(--radius-sm);
   overflow: hidden;
   align-self: start;
@@ -694,7 +701,7 @@ section { padding: var(--space-11) 0; }
   font-family: var(--font-display);
   font-size: var(--text-lg);
   font-weight: 600;
-  color: #FFFFFF;
+  color: var(--color-accent-ink);
   margin-bottom: var(--space-2);
 }
 
@@ -702,10 +709,10 @@ section { padding: var(--space-11) 0; }
   display: block;
   font-size: var(--text-sm);
   line-height: 1.5;
-  color: rgba(243, 241, 234, 0.72);
+  color: var(--color-dark-ink-soft);
 }
 
-.built-proofs a { color: #B9AEFF; }
+.built-proofs a { color: var(--color-accent-on-dark); }
 
 @media (max-width: 860px) {
   .built-panel { grid-template-columns: 1fr; gap: var(--space-7); }
@@ -748,13 +755,7 @@ section { padding: var(--space-11) 0; }
   margin: 0;
 }
 
-/* ---------- Explore (promo cards linking to Story / Design System) ---------- */
-.explore {
-  background: var(--color-bg-alt);
-  border-top: 1px solid var(--color-line);
-  border-bottom: 1px solid var(--color-line);
-}
-
+/* ---------- Promo card grid (.explore-grid, used on /about/'s "Where to read more") ---------- */
 .explore-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1140,7 +1141,7 @@ section { padding: var(--space-11) 0; }
   align-items: start;
 }
 
-.connect-linkedin { padding-top: 4px; }
+.connect-linkedin { padding-top: var(--space-1); }
 
 .contact-form {
   display: flex;
@@ -1197,8 +1198,8 @@ section { padding: var(--space-11) 0; }
   margin: 0;
 }
 
-.form-status.is-success { color: #7FE0A6; }
-.form-status.is-error { color: #F19A9A; }
+.form-status.is-success { color: var(--color-success-on-dark); }
+.form-status.is-error { color: var(--color-error-on-dark); }
 
 /* ---------- About page ---------- */
 .about-intro { padding-bottom: var(--space-9); }
@@ -1387,7 +1388,7 @@ section { padding: var(--space-11) 0; }
   border: 1px solid var(--color-line);
   border-radius: var(--radius);
   padding: var(--space-8);
-  max-width: 720px;
+  max-width: var(--measure);
 }
 
 .hmw-label {
@@ -1452,7 +1453,7 @@ section { padding: var(--space-11) 0; }
   /* was --color-line (1.31:1 on --color-bg, fails WCAG 1.4.3) — same fix
      as .footer-links-sep and .experiment-arrow */
   color: var(--color-ink-soft);
-  font-size: 1.3rem;
+  font-size: var(--text-2xl);
 }
 
 @media (max-width: 900px) {
@@ -1604,7 +1605,7 @@ section { padding: var(--space-11) 0; }
   /* was --color-line (1.31:1 on --color-bg, fails WCAG 1.4.3) — same fix
      as .footer-links-sep, reuses the existing secondary-text tone */
   color: var(--color-ink-soft);
-  font-size: 1.2rem;
+  font-size: var(--text-xl);
   transition: transform var(--duration-base) ease, color var(--duration-base) ease;
 }
 
@@ -1660,17 +1661,66 @@ section { padding: var(--space-11) 0; }
   font-weight: 500;
   font-size: var(--text-hero);
   line-height: 1.15;
-  max-width: 780px;
+  max-width: var(--measure-lg);
   margin: 0 auto var(--space-6);
   text-align: center;
 }
 
 .statement-support {
-  max-width: 560px;
+  max-width: var(--measure-sm);
   margin: 0 auto;
   text-align: center;
   font-size: var(--text-lg);
   color: var(--color-ink-soft);
+}
+
+/* ---------- Lab experiment page structure ---------- */
+/* Replaces the per-page <style> block and inline styles every /lab/N/
+   page used to carry. :where() keeps specificity at (0,0,2), the same as
+   the old in-page `main > section` rule, so classed sections still win. */
+main:where(.lab-main) > section { padding: var(--space-9) 0; }
+
+.lab-finding {
+  text-align: center;
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: var(--space-9) var(--space-8);
+}
+.statement--finding {
+  font-size: var(--text-heading-lg);
+  margin-bottom: var(--space-4);
+}
+.lab-implication {
+  max-width: var(--measure-sm);
+  margin-top: var(--space-8);
+}
+.lab-implication-text {
+  margin: 0;
+  font-size: var(--text-lg);
+  color: var(--color-ink-soft);
+}
+.lab-takeaway {
+  max-width: var(--measure);
+  margin-top: var(--space-6);
+}
+.lab-takeaway-text {
+  margin: 0;
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--color-ink);
+}
+.lab-postscript {
+  max-width: var(--measure-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+.lab-postscript p { color: var(--color-ink-soft); }
+
+/* Next Question: the closing CTA on every experiment page */
+.about-cta.next-question {
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--color-line);
 }
 
 /* ---------- Provenance mark (site-wide authorship disclosure) ---------- */
@@ -1920,6 +1970,9 @@ details.thought-node-card[open] .thought-node-chevron {
   background: var(--color-accent-soft);
 }
 
+.thought-node-date { margin-top: var(--space-5); }
+.thought-node-provenance { margin-top: var(--space-3); }
+
 .thought-node-body {
   padding: 0 var(--space-6) var(--space-6);
   border-top: 1px solid var(--color-line);
@@ -1991,8 +2044,8 @@ details.thought-node-card[open] .thought-node-chevron {
   100% { top: 100%; opacity: 0; }
 }
 
-/* Part divider: groups milestone chapters into the three broad chapters
-   also told on the homepage (Foundation / Scale / Frontier), reusing the
+/* Part divider: groups milestone chapters into three broad parts
+   (Foundation / Scale / Frontier) on /story/, reusing the
    existing .pill component rather than a one-off label. */
 .timeline-part {
   position: relative;
@@ -2531,7 +2584,7 @@ main > section.legal-body {
     justify-content: flex-start;
     text-align: left;
   }
-  .timeline-year { font-size: 2rem; }
+  .timeline-year { font-size: var(--text-3xl); }
   .timeline-card { padding: var(--space-5); }
 
   .timeline::before { left: 18px; transform: none; }
@@ -2622,9 +2675,13 @@ main > section.legal-body {
   border-radius: var(--radius-sm);
   padding: var(--space-2) var(--space-4);
   display: inline-block;
+  line-height: inherit;
+  appearance: none;
+  -webkit-appearance: none;
   cursor: pointer;
   transition: border-color var(--duration-fast) ease, color var(--duration-fast) ease, background var(--duration-fast) ease;
 }
+.filter-chip:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
 .filter-chip:hover { border-color: var(--color-accent); color: var(--color-ink); }
 .filter-chip.is-active {
   background: var(--color-ink);

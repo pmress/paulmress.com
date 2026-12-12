@@ -144,7 +144,15 @@ def main():
         "a11y-contrast", "a11y-motion-reduce", "a11y-underline-links",
         "a11y-text-lg", "a11y-text-xl",
     }
-    dead = sorted(defined - used - js_root_classes)
+    # State classes script.js adds/removes at runtime on elements that do
+    # exist in page markup (filter/scroll state, form and contrast-checker
+    # validation). Never present in static HTML by design, so not dead CSS.
+    # Each one confirmed against script.js 2026-12-12; re-check before adding.
+    js_state_classes = {
+        "has-value", "is-critical", "is-error", "is-invalid", "is-success",
+        "is-scroll-exhausted", "is-scroll-hidden", "is-toolbar-hidden",
+    }
+    dead = sorted(defined - used - js_root_classes - js_state_classes)
     if dead:
         print("CSS CLASSES DEFINED BUT NOT USED ON ANY CURRENT PAGE (candidates for removal):")
         for c in dead:
