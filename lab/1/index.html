@@ -41,15 +41,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"></noscript>
 
-<link rel="stylesheet" href="../../styles.css?v=20260919">
+<link rel="stylesheet" href="../../styles.css?v=20261212b">
 
 <!-- Page-scoped rhythm: this is an experiment artifact, not an article, so it
      runs shorter than a normal site page — sections carry ~45% less vertical
      padding than the site default, and related content is grouped under
      fewer section breaks rather than one full-padding section apiece. -->
-<style>
-  main > section { padding: var(--space-9) 0; }
-</style>
 
 <script type="application/ld+json">
 {
@@ -111,7 +108,7 @@
   </nav>
 </div>
 
-<main id="main">
+<main id="main" class="lab-main">
 
   <!-- HEADER + QUESTION -->
   <section class="about-intro intro-network">
@@ -154,7 +151,7 @@
   <!-- METHOD (past tense: what actually happened building this page) -->
   <section>
     <div class="wrap">
-      <p class="kicker" data-reveal>Method</p>
+      <h2 class="kicker" data-reveal>Method</h2>
 
       <!-- Traditional vs Experiment: the centerpiece comparison. Two bordered
            rows rather than a diagram, so it stays legible at a glance and
@@ -230,7 +227,7 @@
   <!-- THE EXPERIMENT (the artifact itself) -->
   <section>
     <div class="wrap">
-      <p class="kicker" data-reveal>The experiment</p>
+      <h2 class="kicker" data-reveal>The experiment</h2>
       <p class="section-lede" style="margin-bottom:var(--space-6);" data-reveal>The artifact isn&rsquo;t a writeup &mdash; it&rsquo;s <a href="/">this site</a>, live right now. Every page was produced through the pipeline above.</p>
 
       <div class="compare-grid" data-reveal>
@@ -284,20 +281,20 @@
        not a blow-by-blow narration of the test. -->
   <section>
     <div class="wrap">
-      <div class="hmw" style="text-align:center; max-width:720px; margin:0 auto; padding:var(--space-9) var(--space-8);" data-reveal>
-        <p class="kicker" style="margin-bottom:var(--space-4);">Finding</p>
-        <p class="statement" style="font-size:var(--text-heading-lg); margin-bottom:var(--space-4);">Execution wasn&rsquo;t the constraint.<br>Judgment was.</p>
+      <div class="hmw lab-finding" data-reveal>
+        <h2 class="kicker">Finding</h2>
+        <p class="statement statement--finding">Execution wasn&rsquo;t the constraint.<br>Judgment was.</p>
         <p class="statement-support">AI can quickly build what&rsquo;s requested. The harder question is whether it&rsquo;s worth building.</p>
         <p class="statement-support" style="margin-top:var(--space-3);">Yes &mdash; AI can replace a CMS. What made that possible wasn&rsquo;t the tooling; it was reimagining the ways of working around AI from the start.</p>
       </div>
 
-      <div style="max-width:560px; margin-top:var(--space-8);" data-reveal>
-        <p class="kicker">Implication</p>
-        <p style="margin:0; font-size:var(--text-lg); color:var(--color-ink-soft);">AI doesn&rsquo;t replace the marketer. It changes where the marketer adds value.</p>
+      <div class="lab-implication" data-reveal>
+        <h2 class="kicker">Implication</h2>
+        <p class="lab-implication-text">AI doesn&rsquo;t replace the marketer. It changes where the marketer adds value.</p>
       </div>
 
-      <div class="card card--current" style="max-width:720px; margin-top:var(--space-6);" data-reveal>
-        <p style="margin:0; font-size:var(--text-lg); font-weight:600; color:var(--color-ink);">Don&rsquo;t just add AI to the workflow. Redesign the workflow around AI.</p>
+      <div class="card card--current lab-takeaway" data-reveal>
+        <p class="lab-takeaway-text">Don&rsquo;t just add AI to the workflow. Redesign the workflow around AI.</p>
       </div>
     </div>
   </section>
@@ -305,7 +302,7 @@
   <!-- NEXT QUESTION -->
   <section>
     <div class="wrap">
-      <div class="about-cta" style="padding-top:var(--space-8); border-top:1px solid var(--color-line);" data-reveal>
+      <div class="about-cta next-question" data-reveal>
         <p class="kicker">Next Question &middot; 2</p>
         <h2 class="section-title">If AI replaced the CMS, what stops the site from drifting?</h2>
         <p class="section-lede">Replacing the CMS turned out to be the easy part. A CMS also quietly keeps a site consistent &mdash; something still has to do that job now that it&rsquo;s gone.</p>
@@ -357,6 +354,6 @@
   </div>
 </footer>
 
-<script src="../../script.js?v=20260911"></script>
+<script src="../../script.js?v=20261212b"></script>
 </body>
 </html>

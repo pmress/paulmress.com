@@ -503,8 +503,12 @@ document.querySelectorAll(".content-toolbar").forEach((toolbar) => {
   sortSelect.addEventListener("change", resetAndApply);
   filterGroup.querySelectorAll(".filter-chip").forEach((chip) => {
     chip.addEventListener("click", () => {
-      filterGroup.querySelectorAll(".filter-chip").forEach((c) => c.classList.remove("is-active"));
+      filterGroup.querySelectorAll(".filter-chip").forEach((c) => {
+        c.classList.remove("is-active");
+        c.setAttribute("aria-pressed", "false");
+      });
       chip.classList.add("is-active");
+      chip.setAttribute("aria-pressed", "true");
       activeFilter = chip.getAttribute("data-filter");
       resetAndApply();
     });
@@ -513,9 +517,15 @@ document.querySelectorAll(".content-toolbar").forEach((toolbar) => {
     clearAllBtn.addEventListener("click", () => {
       searchInput.value = "";
       activeFilter = "all";
-      filterGroup.querySelectorAll(".filter-chip").forEach((c) => c.classList.remove("is-active"));
+      filterGroup.querySelectorAll(".filter-chip").forEach((c) => {
+        c.classList.remove("is-active");
+        c.setAttribute("aria-pressed", "false");
+      });
       const allChip = filterGroup.querySelector('[data-filter="all"]');
-      if (allChip) allChip.classList.add("is-active");
+      if (allChip) {
+        allChip.classList.add("is-active");
+        allChip.setAttribute("aria-pressed", "true");
+      }
       sortSelect.value = sortSelect.querySelector("option")?.value || "newest";
       resetAndApply();
     });

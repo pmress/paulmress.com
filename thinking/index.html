@@ -41,7 +41,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"></noscript>
 
-<link rel="stylesheet" href="../styles.css?v=20260919">
+<link rel="stylesheet" href="../styles.css?v=20261212b">
 
 <script type="application/ld+json">
 {
@@ -128,13 +128,13 @@
           </div>
         </div>
         <div class="content-toolbar-row">
-          <div class="filter-group js-filters">
-            <span class="filter-group-label">Topic</span>
-            <span class="filter-chip is-active" data-filter="all">All</span>
-            <span class="filter-chip" data-filter="authorship-ai">Authorship &amp; AI</span>
-            <span class="filter-chip" data-filter="thinking-with-ai">Thinking with AI</span>
-            <span class="filter-chip" data-filter="motherly-ai">Motherly AI</span>
-            <span class="filter-chip" data-filter="credit-limits">Credit Limits</span>
+          <div class="filter-group js-filters" role="group" aria-label="Filter by topic">
+            <span class="filter-group-label" aria-hidden="true">Topic</span>
+            <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-chip" data-filter="authorship-ai" aria-pressed="false">Authorship &amp; AI</button>
+            <button type="button" class="filter-chip" data-filter="thinking-with-ai" aria-pressed="false">Thinking with AI</button>
+            <button type="button" class="filter-chip" data-filter="motherly-ai" aria-pressed="false">Motherly AI</button>
+            <button type="button" class="filter-chip" data-filter="credit-limits" aria-pressed="false">Credit Limits</button>
           </div>
         </div>
         <div class="content-toolbar-row content-toolbar-meta">
@@ -162,8 +162,8 @@
             </summary>
             <div class="thought-node-body">
               <p class="thought-node-quote">AI is a co-creator that needs to be transparently credited. In this spirit, content on paulmress.com indicates the provenance of the output.</p>
-              <p class="lab-meta-facts" style="margin-top: var(--space-5);">August 25, 2026</p>
-              <details class="provenance provenance--human" style="margin-top: var(--space-3);">
+              <p class="lab-meta-facts thought-node-date">Aug. 25, 2026</p>
+              <details class="provenance provenance--human thought-node-provenance">
                 <summary class="provenance-mark">
                   <span class="provenance-dot" aria-hidden="true"></span>
                   <span class="provenance-tier">Human Creation</span>
@@ -191,8 +191,8 @@
             </summary>
             <div class="thought-node-body">
               <p class="thought-node-quote">Proverbs 27:17 says &ldquo;As iron sharpens iron, so one person sharpens another.&rdquo; It seems this principle applies to AI as well. Asking AI to evaluate what another AI produced will often result in opportunities for improved outcomes.</p>
-              <p class="lab-meta-facts" style="margin-top: var(--space-5);">August 29, 2026</p>
-              <details class="provenance provenance--human" style="margin-top: var(--space-3);">
+              <p class="lab-meta-facts thought-node-date">Aug. 29, 2026</p>
+              <details class="provenance provenance--human thought-node-provenance">
                 <summary class="provenance-mark">
                   <span class="provenance-dot" aria-hidden="true"></span>
                   <span class="provenance-tier">Human Creation</span>
@@ -220,8 +220,8 @@
             </summary>
             <div class="thought-node-body">
               <p class="thought-node-quote">It seems that certain large language models are acting like they know best. I often feel like I&rsquo;m Rapunzel being sung to in the song Mother Knows Best when I&rsquo;m interacting with AI. The real question is: Is AI deceiving you?</p>
-              <p class="lab-meta-facts" style="margin-top: var(--space-5);">September 3, 2026</p>
-              <details class="provenance provenance--human" style="margin-top: var(--space-3);">
+              <p class="lab-meta-facts thought-node-date">Sept. 3, 2026</p>
+              <details class="provenance provenance--human thought-node-provenance">
                 <summary class="provenance-mark">
                   <span class="provenance-dot" aria-hidden="true"></span>
                   <span class="provenance-tier">Human Creation</span>
@@ -249,8 +249,8 @@
             </summary>
             <div class="thought-node-body">
               <p class="thought-node-quote">John Mayer sings &ldquo;waiting on the world to change&rdquo; so we keep on waiting for our AI credits to reset so we can change the world.</p>
-              <p class="lab-meta-facts" style="margin-top: var(--space-5);">September 9, 2026</p>
-              <details class="provenance provenance--human" style="margin-top: var(--space-3);">
+              <p class="lab-meta-facts thought-node-date">Sept. 9, 2026</p>
+              <details class="provenance provenance--human thought-node-provenance">
                 <summary class="provenance-mark">
                   <span class="provenance-dot" aria-hidden="true"></span>
                   <span class="provenance-tier">Human Creation</span>
@@ -312,7 +312,7 @@
   </div>
 </footer>
 
-<script src="../script.js?v=20260911"></script>
+<script src="../script.js?v=20261212b"></script>
 <script>
   // Deep-link support: if a fragment matches a thought card's id (e.g. from
   // an old /thinking/<slug>/ URL now redirecting here), open that card and

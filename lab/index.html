@@ -41,7 +41,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"></noscript>
 
-<link rel="stylesheet" href="../styles.css?v=20260919">
+<link rel="stylesheet" href="../styles.css?v=20261212b">
 
 <script type="application/ld+json">
 {
@@ -99,9 +99,9 @@
         </button>
       </div>
       <p class="kicker" data-reveal>Lab</p>
-      <h1 class="about-title" data-reveal>A systematic investigation of how AI changes marketing.</h1>
+      <h1 class="about-title" data-reveal>Can AI build a website? This one started as an experiment.</h1>
       <p class="section-lede" data-reveal>
-        Each entry starts with a hypothesis and ends with a result &mdash; supported, rejected,
+        Each entry starts with a hypothesis and ends with a finding &mdash; supported, rejected,
         or inconclusive &mdash; with the receipts attached: real input, real output,
         what worked, what didn&rsquo;t. Not a stream of opinions. Evidence, entry by entry.
       </p>
@@ -129,12 +129,12 @@
           </div>
         </div>
         <div class="content-toolbar-row">
-          <div class="filter-group js-filters">
-            <span class="filter-group-label">Status</span>
-            <span class="filter-chip is-active" data-filter="all">All</span>
-            <span class="filter-chip" data-filter="supported">Supported</span>
-            <span class="filter-chip" data-filter="rejected">Rejected</span>
-            <span class="filter-chip" data-filter="inconclusive">Inconclusive</span>
+          <div class="filter-group js-filters" role="group" aria-label="Filter by status">
+            <span class="filter-group-label" aria-hidden="true">Status</span>
+            <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-chip" data-filter="supported" aria-pressed="false">Supported</button>
+            <button type="button" class="filter-chip" data-filter="rejected" aria-pressed="false">Rejected</button>
+            <button type="button" class="filter-chip" data-filter="inconclusive" aria-pressed="false">Inconclusive</button>
           </div>
         </div>
         <div class="content-toolbar-row content-toolbar-meta">
@@ -303,6 +303,6 @@
   </div>
 </footer>
 
-<script src="../script.js?v=20260911"></script>
+<script src="../script.js?v=20261212b"></script>
 </body>
 </html>

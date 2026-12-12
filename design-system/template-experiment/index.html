@@ -21,13 +21,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"></noscript>
 
-<link rel="stylesheet" href="../../styles.css?v=20260919">
+<link rel="stylesheet" href="../../styles.css?v=20261212b">
 
 <!-- Page-scoped rhythm: an experiment is an artifact, not an article — it runs
      shorter than a normal site page. Keep this on the real page. -->
-<style>
-  main > section { padding: var(--space-9) 0; }
-</style>
 
 <script type="application/ld+json">
 {
@@ -71,7 +68,7 @@
   </nav>
 </div>
 
-<main id="main">
+<main id="main" class="lab-main">
 
   <!-- TEMPLATE NOTICE -->
   <section style="padding-bottom:0;">
@@ -112,12 +109,12 @@
         running &mdash; orient a stranger fast.]
       </p>
       <div class="lab-meta" data-reveal>
-        <span class="pill pill--ongoing">[Ongoing / Supported / Rejected / Inconclusive]</span>
+        <span class="pill pill--supported">[Supported / Rejected / Inconclusive]</span>
         <span class="lab-meta-facts">Updated [Mon. D, YYYY]</span>
       </div>
       <!-- Keep this "Updated" date current whenever you revise the page. Subtle,
            secondary metadata only — never a heading, and never "Published": this
-           is a live, ongoing experiment log, not a finished article. -->
+           is a revisable experiment log, not a finished article. -->
     </div>
   </section>
 
@@ -147,7 +144,7 @@
        current status.) -->
   <section>
     <div class="wrap">
-      <p class="kicker" data-reveal>Method</p>
+      <h2 class="kicker" data-reveal>Method</h2>
 
       <div class="workflow-compare" data-reveal>
         <div class="workflow-compare-row">
@@ -203,7 +200,7 @@
        to see or try is a blog post wearing a lab coat) -->
   <section>
     <div class="wrap">
-      <p class="kicker" data-reveal>The experiment</p>
+      <h2 class="kicker" data-reveal>The experiment</h2>
       <p class="section-lede" data-reveal>[Describe the artifact and link to it if it's live &mdash; the tangible thing this experiment produced, not just prose about it.]</p>
 
       <div class="compare-grid" data-reveal>
@@ -253,22 +250,22 @@
        you actually did); Finding and Implication are present tense (what
        the experiment currently tells you, what you believe it means); Next
        Question below is future/ongoing framing. Keep the experiment reading
-       as live and ongoing, not a completed, controlled study. -->
+       as one practitioner's evidence, not a completed, controlled study. -->
   <section>
     <div class="wrap">
-      <div class="hmw" style="text-align:center; max-width:720px; margin:0 auto; padding:var(--space-9) var(--space-8);" data-reveal>
-        <p class="kicker" style="margin-bottom:var(--space-4);">Finding</p>
-        <p class="statement" style="font-size:var(--text-heading-lg); margin-bottom:var(--space-4);">[The honest, specific thing that surprised you &mdash; not a generic AI take.]</p>
+      <div class="hmw lab-finding" data-reveal>
+        <h2 class="kicker">Finding</h2>
+        <p class="statement statement--finding">[The honest, specific thing that surprised you &mdash; not a generic AI take.]</p>
         <p class="statement-support">[One supporting sentence, if needed. Delete this line if the statement stands alone.]</p>
       </div>
 
-      <div style="max-width:560px; margin-top:var(--space-8);" data-reveal>
-        <p class="kicker">Implication</p>
-        <p style="margin:0; font-size:var(--text-lg); color:var(--color-ink-soft);">[What you believe the finding means for marketing &mdash; the "so what," one sentence.]</p>
+      <div class="lab-implication" data-reveal>
+        <h2 class="kicker">Implication</h2>
+        <p class="lab-implication-text">[What you believe the finding means for marketing &mdash; the "so what," one sentence.]</p>
       </div>
 
-      <div class="card card--current" style="max-width:720px; margin-top:var(--space-6);" data-reveal>
-        <p style="margin:0; font-size:var(--text-lg); font-weight:600; color:var(--color-ink);">[The primary, quotable takeaway &mdash; what a reader should do differently because of this.]</p>
+      <div class="card card--current lab-takeaway" data-reveal>
+        <p class="lab-takeaway-text">[The primary, quotable takeaway &mdash; what a reader should do differently because of this.]</p>
       </div>
     </div>
   </section>
@@ -282,7 +279,7 @@
        experiment's own Next Question to this one once it ships. -->
   <section>
     <div class="wrap">
-      <div class="about-cta" style="padding-top:var(--space-8); border-top:1px solid var(--color-line);" data-reveal>
+      <div class="about-cta next-question" data-reveal>
         <p class="kicker">Next Question &middot; [N+1]</p>
         <h2 class="section-title">[The open question this finding raised]</h2>
         <p class="section-lede">[What's still unresolved, teasing whatever comes next.]</p>
@@ -334,6 +331,6 @@
   </div>
 </footer>
 
-<script src="../../script.js?v=20260911"></script>
+<script src="../../script.js?v=20261212b"></script>
 </body>
 </html>

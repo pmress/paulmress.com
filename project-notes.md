@@ -1,5 +1,46 @@
 # Project notes
 
+## 2026-12-12 — Design-system drift fixes (post-repositioning audit)
+
+- Templates: `templates/partials/nav.html` now About / Story / Contact (was
+  the pre-Dec 12 Lab / Thinking / About); `footer.html` gained the missing
+  `.footer-links--legal` row. Rendering `lab-experiment.example.json` now
+  matches a live Lab page's nav and footer exactly.
+- Tokens (Principle 01): new `--color-accent-hover`, `--color-accent-on-dark`,
+  `--color-dark-line`, `--color-dark-ink-soft`, `--color-success-on-dark`,
+  `--color-error-on-dark`, and reading widths `--measure-sm` (560px) /
+  `--measure` (720px) / `--measure-lg` (780px). `.built-panel`, `.kicker-dark`,
+  `.btn-primary:hover`, `.form-status` now use them; raw font sizes that
+  equalled tokens swapped for the tokens. Built panel padding is now
+  `clamp(--space-7, 5vw, --space-10)` (was 28px/56px), slightly roomier.
+- Lab pages: per-page `<style>` block and raw-px inline styles replaced by
+  shared classes (`.lab-main`, `.lab-finding`, `.statement--finding`,
+  `.lab-implication(-text)`, `.lab-takeaway(-text)`, `.lab-postscript`,
+  `.about-cta.next-question`). Implication width unified at 560px (Lab 7 and
+  9-11 were 620px). Section labels Method / The experiment / Finding /
+  Implication / Postscript are now `h2.kicker` — fixes the h1→h3 skip the
+  accessibility checker flagged on all 11 pages. Next Question buttons all
+  read "Read Experiment N →".
+- Filter chips on /lab/ and /thinking/ are `<button aria-pressed>` inside a
+  `role="group"` (were click-only spans, unreachable by keyboard).
+- Copy: "Connect" → "Contact" on privacy/terms/ask-paul; /lab/ H1 is now
+  "Can AI build a website? This one started as an experiment." (Paul's
+  pick); lede says "finding" not "result"; /story/ intro lost "the same arc
+  as the homepage" (Paul); Thinking dates now "Aug. 25, 2026" style;
+  /design-system/ title uses "Dr. Paul Ress, DBA".
+- /design-system/: Ongoing pill marked reserved, `.lab-hypothesis` and
+  `.pull-quote` marked reserved, used-on captions corrected, Contact pattern
+  demo rebuilt, new swatches + Reading widths group, and a new
+  "Page-specific patterns" group documenting every live class that had no
+  entry. Dead `.explore` and `.hero-note` CSS removed.
+- `audit-site.py`: JS runtime state classes allowlisted so they stop showing
+  as dead CSS. `content-manifest.json`: /lab/10/ registered; Drive-resynced
+  pages' timestamps updated.
+- Cache-bust: all pages now `styles.css?v=20261212b`, `script.js?v=20261212b`.
+- Checks: audit-site.py clean (22 pages); accessibility_check.py 0 failures
+  on all 23 pages checked (was 15); local-preview-check OK at 4 widths;
+  pixel diff vs main shows only the intended changes.
+
 ## 2026-09-19 — Reduced-motion guard fix for `.scroll-cue` + related selectors
 
 - Bug: `.scroll-cue span`'s `scroll-cue` animation had no
